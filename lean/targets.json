@@ -24,6 +24,30 @@
           "value": "给定边划分和生成元的精确阶数，有限判据可判定两者能否在同一个阿贝尔 Cayley 图的诱导嵌入中实现。判据通过时，所构造的商群直接给出宿主。"
         }
       },
+      "review": {
+        "boundary_cases": "The paper takes connected graphs with at least two vertices. At order two the signs coincide and injectivity in a realization forces that class to be a matching.",
+        "correspondence": {
+          "conclusion": "For any root and corresponding walks, a finite abelian realization exists exactly when some orientation passes all four tests in the finite quotient.",
+          "correspondence": "The frozen manuscript gives the realization from the paper and the criterion from the fixed upstream theorem. Lean retains the full realization and both directions of the finite criterion.",
+          "definitions": "Reverse-invariant arc labels encode the undirected partition. Signed values encode inverse classes. The graph embedding into the simple additive Cayley graph encodes inducedness.",
+          "hypotheses": "The graph is finite, simple, connected and has at least two vertices. Every nonempty edge class has maximum degree at most two, including matchings, and has a specified order of at least two.",
+          "reviewer": "site-review-RteGy0k6gEZY5NlCGoDhYaQ0E1cSdCcrHE4Rxfo-W2o",
+          "scope": "The target addresses all of Problem Four on the paper domain. The paper supplies the question and the fixed Trureturing theorem supplies the complete characterization.",
+          "source_statement": "Problem Four in Section Eight asks for a characterization of induced realizability of a specified edge partition with prescribed generator orders. Section Two supplies its conventions and definitions."
+        },
+        "dependencies": "Section Two gives the graph and embedding definitions, the minimal connection set and the class restrictions. The fixed Trureturing equivalence establishes the finite criterion in both directions.",
+        "domains": "The vertex and edge class types are finite, and the prescribed orders are natural numbers at least two. The finite quotient is a host in the universe of the index type.",
+        "evidence": {
+          "audit_sha256": "664c00105573b91371cf7b22db68e2b9c653f6b75edab6cae1a6405bbfe195a1",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2e240824eb8f0dae79e9abdc1eff7fecb3717d9ec6afca1e9cb6aca5d8930b30"
+        },
+        "nonvacuity": "Connectedness ensures rooted walks exist. The two-vertex single-edge graph realizes the sole class of order two in the cyclic group of order two.",
+        "preparer": "site-publication-f0c072bec66bfa24a1efcafc444797bfe376db1c",
+        "reviewer": "site-review-RteGy0k6gEZY5NlCGoDhYaQ0E1cSdCcrHE4Rxfo-W2o",
+        "source_sha256": "47fc7bc3c70b705a6d99a5c1ec235c99a6aff76d41ec5539db27dd5b47a11246",
+        "target_digest": "5b7faa3316311414a4bbd07abd7b99d0b5bc9f65b38731f51137a6f247b75ad9"
+      },
       "source": {
         "authors": [
           "Rigobert Fokam Souop",
@@ -35,7 +59,7 @@
         "revision": "f0c072bec66bfa24a1efcafc444797bfe376db1c",
         "sha256": "47fc7bc3c70b705a6d99a5c1ec235c99a6aff76d41ec5539db27dd5b47a11246"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "5b7faa3316311414a4bbd07abd7b99d0b5bc9f65b38731f51137a6f247b75ad9"
     }
   }

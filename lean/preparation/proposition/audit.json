@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The one-vertex graph lies outside the stated paper domain, while the two-vertex connected graph is included.",
+      "clause": "graph-domain",
+      "conclusion": "Both realization and the quotient test concern the same input graph.",
+      "definitions": "A simple graph is undirected and loopless. Nontriviality means there are at least two vertices.",
+      "dependencies": "Section Two states the standing conventions that govern Problem Four in Section Eight.",
+      "hypotheses": "The source preliminaries impose finiteness, simplicity, connectivity and at least two vertices.",
+      "nonvacuity": "The graph consisting of two vertices and one edge satisfies the domain and admits a one-class instance.",
+      "quantifiers": "Every finite vertex type and every simple graph on it is within the outer quantifiers.",
+      "scope_and_credit": "The graph domain is credited to Fokam Souop and Bitjoka and is preserved in the frozen target.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A prescribed order of two excludes realizations with two incident edges in that class by the order-two matching constraint.",
+      "clause": "edge-partition-and-orders",
+      "conclusion": "Each input class may be a matching or have maximum degree two, and its prescribed order is compared to the exact additive order.",
+      "definitions": "An arc is an ordered adjacent pair. Invariance under reversal gives a map on undirected edges, and surjectivity makes every class nonempty.",
+      "dependencies": "Problem Four specifies the classes and orders, and Definition Two dot Four and Lemma Two dot Five fix the class conventions.",
+      "hypotheses": "Every specified order is at least two. Counting the neighbours in a class counts its degree in the corresponding spanning subgraph.",
+      "nonvacuity": "The single-edge graph with one class meets the degree bound and surjectivity even at the lowest prescribed order.",
+      "quantifiers": "For each finite class index type the target ranges over every prescribed order function and every admissible class assignment.",
+      "scope_and_credit": "The source poses the degree-restricted question. The upstream theorem applies to all symmetric surjective class maps, including these inputs.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Looplessness covers equal vertices. Reversing the subtraction order preserves connection membership by symmetry.",
+      "clause": "finite-induced-realization",
+      "conclusion": "For each pair of distinct vertices, adjacency is equivalent to membership of their difference in the symmetric connection set.",
+      "definitions": "A Lean graph embedding is injective and preserves and reflects adjacency. The simple additive Cayley graph uses the signed generator differences.",
+      "dependencies": "Definition Two dot One gives induced embeddings. Lemma Two dot Two permits retaining only differences realized by edges.",
+      "hypotheses": "The host is finite and additive commutative. Generator orders at least two ensure that the connection set excludes zero.",
+      "nonvacuity": "The cyclic group of order two with its unique nonzero connection element realizes the single-edge graph.",
+      "quantifiers": "The realization chooses a host group, a family of generators and an embedding of the entire graph.",
+      "scope_and_credit": "The realization follows the definition of Fokam Souop and Bitjoka as encoded in the upstream Realization structure.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At order two the two signs agree and injectivity of labels permits at most one neighbour from that class at a fixed vertex.",
+      "clause": "exact-class-realization",
+      "conclusion": "An edge belongs to its assigned inverse class and no other class, so the corresponding class part equals the specified edge part.",
+      "definitions": "An inverse class consists of a representative and its negative. Excluding equality up to sign makes the classes pairwise distinct.",
+      "dependencies": "Definition Two dot Four defines the partition, Lemma Two dot Five describes order two and Lemma Two dot Two permits removing unused classes.",
+      "hypotheses": "Surjectivity uses every class and the exact order condition gives the prescribed additive order of its representative.",
+      "nonvacuity": "The sole inverse class in the two-vertex order-two example is nonempty and covers both oriented arcs.",
+      "quantifiers": "Every generator satisfies its given order, every pair of distinct indices satisfies the separation condition, and every arc has its prescribed signed difference.",
+      "scope_and_credit": "The paper gives the definition and local restrictions. Trureturing establishes the simultaneous realization criterion.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The walk from the root to itself can be empty or a nonempty closed walk.",
+      "clause": "rooted-walks",
+      "conclusion": "For each fixed family, the criterion uses labels obtained from those chosen walks.",
+      "definitions": "Walks have endpoints in their type. The family supplies a walk from the common root to each vertex.",
+      "dependencies": "The source supplies connectedness and the fixed Trureturing declaration takes the root and walk family as parameters.",
+      "hypotheses": "Connectedness guarantees that a walk from the root to each endpoint exists.",
+      "nonvacuity": "The nontrivial connected domain has a root and allows one walk from it to each vertex.",
+      "quantifiers": "The root and entire walk family are universal inputs outside the equivalence and the existential orientation choice.",
+      "scope_and_credit": "Arbitrary root and walk choices belong to the finite quotient characterization credited to Trureturing.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An empty walk sums to zero. At order two opposite direction flags can give the same signed vector.",
+      "clause": "signed-walk-sums",
+      "conclusion": "The sum produces a product-group label for each vertex using its chosen rooted walk.",
+      "definitions": "The product has one cyclic coordinate per class. Each step adds or subtracts its coordinate basis vector according to the direction.",
+      "dependencies": "The upstream basis, arcStep and walkSum use this product and the same recursion.",
+      "hypotheses": "Opposite arcs have opposite direction flags and the same class. The walk recurrence uses the respective signed first step.",
+      "nonvacuity": "Simple edges admit an orientation, and the nil and step rules determine the sum by walk recursion.",
+      "quantifiers": "The orientation assigns directions to all arcs, and the sum equations range over every empty walk and every walk extended by an initial arc.",
+      "scope_and_credit": "The signed walk construction is credited to the fixed Trureturing characterization of the original problem.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Reverse arcs can give dependent relations. A zero discrepancy adds no relation and leaves all tests in place.",
+      "clause": "quotient-relations",
+      "conclusion": "Their quotient enforces the prescribed signed difference for each edge and itself forms a finite abelian candidate host.",
+      "definitions": "A relation is the head label minus the tail label minus the signed step. Additive subgroup closure gives the generated relation subgroup.",
+      "dependencies": "The fixed relationVector, relations and Candidate definitions use this subgroup and its quotient images.",
+      "hypotheses": "The orientation and walk family determine all relation vectors in the finite product of cyclic groups.",
+      "nonvacuity": "The product of the given finite cyclic groups is finite, with a well-defined subgroup generated by the finite set of discrepancies.",
+      "quantifiers": "Each ordered adjacent pair contributes a relation. The quotient map is applied to every basis vector and every vertex label.",
+      "scope_and_credit": "The quotient construction is credited to Trureturing, which applies the source concepts of generator classes and inducedness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At order two signs agree. A complete graph has no nonedge pairs, while the remaining tests still apply.",
+      "clause": "equivalence-and-four-tests",
+      "conclusion": "A realization supplies a passing orientation. A passing orientation gives an induced realization with the prescribed classes and orders in the quotient.",
+      "definitions": "The quotient tests require exact additive orders, distinct inverse classes, injective vertex labels and exclusion of all signed generator differences at nonedges.",
+      "dependencies": "The fixed result proves both directions using comparison with a realizing host in one direction and quotient labels in the other.",
+      "hypotheses": "The input graph, class map and prescribed orders are common to both sides. Quotient relations already enforce each assigned edge difference.",
+      "nonvacuity": "The one-edge input with prescribed order two gives distinct labels in the cyclic quotient and meets all four tests.",
+      "quantifiers": "The equivalence compares existence of a realization with existence of a passing orientation. The nonedge test ranges over every distinct nonadjacent pair and every class.",
+      "scope_and_credit": "The equivalence answers the entire question of Fokam Souop and Bitjoka. Blueprint credits its proof to the fixed Trureturing declaration.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2e240824eb8f0dae79e9abdc1eff7fecb3717d9ec6afca1e9cb6aca5d8930b30",
+  "repository": "lean4human/L4H-20261211-224402-ED11-AbelianCayleyEmbeddingsWithPrescribedGeneratorOrders",
+  "reviewer_operation": "site-review-RteGy0k6gEZY5NlCGoDhYaQ0E1cSdCcrHE4Rxfo-W2o",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Section Eight Problem Four asks for one characterization. The manuscript preserves the graph conventions, generator partition, exact prescribed orders and inducedness from the paper. The Lean proposition captures the finite host and full partition on the realization side and all four quotient tests on the criterion side, for every root and walk family. The order-two boundary and nonedge conditions are covered. The fixed Trureturing declaration proves both implications on a domain containing every source input. The source authors receive credit for the question and class restrictions, and Trureturing receives credit for the full characterization.",
+  "source_digest": "47fc7bc3c70b705a6d99a5c1ec235c99a6aff76d41ec5539db27dd5b47a11246",
+  "target_id": "proposition"
+}
