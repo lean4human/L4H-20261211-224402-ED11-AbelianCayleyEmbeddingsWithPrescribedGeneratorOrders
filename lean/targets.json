@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-224402-ED11-AbelianCayleyEmbeddingsWithPrescribedGeneratorOrders",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Rigobert Fokam Souop and Laurent Bitjoka ask in Problem 4 when a given edge partition with prescribed generator orders is the generator partition of an induced embedding into an abelian Cayley graph.\n\nThe criterion uses any root $r\\in V$ and any rooted walks $p_v$ from $r$ to the vertices $v$. Put $P=\\prod_{i\\in I}\\mathbb Z/m_i\\mathbb Z$ and let $e_i$ be the unit vector in coordinate $i$. For an orientation of the edges, assign to each ordered adjacent pair $(u,v)$ the step $a_{uv}=e_i$ along the orientation and $a_{uv}=-e_i$ against it when $uv\\in E_i$. Let $x_v$ be the sum of these steps along $p_v$ and form\n$$Q=P\\big/\\left\\langle x_v-x_u-a_{uv}: (u,v)\\text{ is an ordered adjacent pair}\\right\\rangle.$$\nAn induced embedding realizing the prescribed partition and orders exists if and only if some orientation gives a quotient in which every $\\bar e_i$ has order exactly $m_i$, the classes $\\{\\bar e_i,-\\bar e_i\\}$ are pairwise distinct, the labels $\\bar x_v$ are pairwise distinct, and $\\bar x_v-\\bar x_u\\notin\\{\\bar e_i,-\\bar e_i\\}$ for every distinct nonadjacent pair $u,v$ and every $i\\in I$. The bars denote images in $Q$.",
+          "title": "Prescribed generator orders for induced abelian Cayley embeddings",
+          "value": "A finite test for simultaneous realization of a specified edge partition and exact generator orders in an induced abelian Cayley embedding. The same quotient gives a host whenever the test succeeds."
+        },
+        "zh": {
+          "statement": "Rigobert Fokam Souop 与 Laurent Bitjoka 在第 4 题问，给定边划分和各部分所对应的生成元阶数，何时该划分是阿贝尔 Cayley 图某个诱导嵌入的生成元划分？\n\n判据可任取根顶点 $r\\in V$，并为每个顶点 $v$ 任取一条从 $r$ 出发到达 $v$ 的游走 $p_v$。令 $P=\\prod_{i\\in I}\\mathbb Z/m_i\\mathbb Z$，以 $e_i$ 表示第 $i$ 个坐标的单位向量。给每条边选定方向。若 $uv\\in E_i$，沿选定方向的有序邻接对 $(u,v)$ 的步长取 $a_{uv}=e_i$，逆向取 $a_{uv}=-e_i$。令 $x_v$ 为沿 $p_v$ 的步长之和，并构造商群\n$$Q=P\\big/\\left\\langle x_v-x_u-a_{uv}: (u,v)\\text{ 为有序邻接对}\\right\\rangle.$$\n实现指定划分和阶数的诱导嵌入存在，当且仅当某种边定向使商群满足以下条件。每个 $\\bar e_i$ 的阶恰为 $m_i$，逆元类 $\\{\\bar e_i,-\\bar e_i\\}$ 两两不同，顶点标签 $\\bar x_v$ 两两不同，并且对任意不相邻的不同顶点 $u,v$ 及每个 $i\\in I$，有 $\\bar x_v-\\bar x_u\\notin\\{\\bar e_i,-\\bar e_i\\}$。上划线表示在 $Q$ 中的像。",
+          "title": "阿贝尔 Cayley 图诱导嵌入中的指定生成元阶数",
+          "value": "给定边划分和生成元的精确阶数，有限判据可判定两者能否在同一个阿贝尔 Cayley 图的诱导嵌入中实现。判据通过时，所构造的商群直接给出宿主。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Rigobert Fokam Souop",
+          "Laurent Bitjoka"
+        ],
+        "locator": "Section Eight, Problem Four, with the graph conventions and the definitions of induced embedding and generator partition in Section Two.",
+        "path": "README.md",
+        "prior_credit": "Rigobert Fokam Souop and Laurent Bitjoka posed the question and proved necessary conditions on individual generator classes. Trureturing subsequently proved the full finite quotient criterion in Lean.",
+        "revision": "f0c072bec66bfa24a1efcafc444797bfe376db1c",
+        "sha256": "47fc7bc3c70b705a6d99a5c1ec235c99a6aff76d41ec5539db27dd5b47a11246"
+      },
+      "state": "preparing",
+      "target_digest": "5b7faa3316311414a4bbd07abd7b99d0b5bc9f65b38731f51137a6f247b75ad9"
+    }
+  }
 }
